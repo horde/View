@@ -87,7 +87,7 @@ class Horde_View_Helper_Benchmark_Timer
             $message = sprintf('%s (%.5f)', $this->_message, $elapsed);
 
             // Log message (level may be specified as integer or string).
-            if (is_integer($this->_level)) {
+            if (is_int($this->_level)) {
                 $this->_logger->log($message, $this->_level);
             } else {
                 $this->_logger->{$this->_level}($message);

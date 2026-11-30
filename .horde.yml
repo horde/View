@@ -44,7 +44,7 @@ dependencies:
       horde/test: ^3
       horde/log: ^3
 vendor: horde
-keywords: null
+keywords: []
 ci-platform:
   '8.0':
     - php: ^7.4 || ^8
